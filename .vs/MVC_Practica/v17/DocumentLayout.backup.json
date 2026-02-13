@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\views\\shared\\_workpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\shared\\_workpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\wwwroot\\assets\\js\\custom.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\wwwroot\\assets\\js\\custom.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc5\\mvc_practica\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T17:21:32.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\About\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T17:21:04.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Controllers\\CartController.cs",
+              "RelativeToolTip": "MVC_Practica\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T17:20:57.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_Practica\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:50:07.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_WorkPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Shared\\_WorkPartial.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Shared\\_WorkPartial.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Shared\\_WorkPartial.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Shared\\_WorkPartial.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T16:43:21.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "custom.js",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\wwwroot\\assets\\js\\custom.js",
+              "RelativeDocumentMoniker": "MVC_Practica\\wwwroot\\assets\\js\\custom.js",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\wwwroot\\assets\\js\\custom.js",
+              "RelativeToolTip": "MVC_Practica\\wwwroot\\assets\\js\\custom.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-13T16:42:05.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc5\\MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T16:28:49.807Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
